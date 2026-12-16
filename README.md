@@ -11,7 +11,7 @@ tácticas, pedagogía por edad, imprevistos de partido y glosario), **preparar**
 táctica, constructor de sesiones y cronómetro) y **gestionar** (plantilla, asistencia, convocatoria, modo partido e
 informe). Funciona sin conexión, como PWA instalable y como app Android/iOS con Capacitor.
 
-🌐 **Demo:** [coachhub-tawny.vercel.app](https://coachhub-tawny.vercel.app) (modo local: no hace falta cuenta, los datos se
+🌐 **Demo:** [coachhub.adrianmartinezmedina.dev](https://coachhub.adrianmartinezmedina.dev) (modo local: no hace falta cuenta, los datos se
 guardan en tu dispositivo).
 
 ## Capturas
@@ -32,13 +32,14 @@ guardan en tu dispositivo).
 </table>
 
 Más capturas (escritorio, tablet y móvil) en [docs/screenshots/](./docs/screenshots/); se regeneran con
-`node scripts/screenshots.mjs --base https://coachhub-tawny.vercel.app --out docs/screenshots --themes light --scale 2 --max-width 1600 --viewport-only`.
+`node scripts/screenshots.mjs --base https://coachhub.adrianmartinezmedina.dev --out docs/screenshots --themes light --scale 2 --max-width 1600 --viewport-only`.
 El antes y el después del rediseño de la versión 0.9.0 están en `docs/REDISENO.md`.
 
 ## Documentación
 
 | Documento                                            | Contenido                                                              |
 | ---------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AGENTS.md`                             | Contexto para IA y para retomar el desarrollo                          |
 | [docs/FUNCIONALIDADES.md](./docs/FUNCIONALIDADES.md) | Todas las funcionalidades, por fases (0–8)                             |
 | [docs/TECNOLOGIAS.md](./docs/TECNOLOGIAS.md)         | Lenguajes, stack y herramientas                                        |
 | [docs/ARQUITECTURA.md](./docs/ARQUITECTURA.md)       | Carpetas, capa de servicios offline-first y decisiones (ADR)           |
@@ -46,7 +47,8 @@ El antes y el después del rediseño de la versión 0.9.0 están en `docs/REDISE
 | [docs/PUBLICACION.md](./docs/PUBLICACION.md)         | Compilar y publicar las apps en Google Play y App Store                |
 | `docs/FASE8.md`                     | Backlog: comunidad, CMS, push y premium                                |
 | `docs/REDISENO.md`               | Rediseño 0.9.0: sistema de diseño, Lighthouse y capturas antes/después |
-| [docs/ROADMAP.md](./docs/ROADMAP.md)                 | Plan para pasar a producto                                             |
+| [docs/ROADMAP.md](./docs/ROADMAP.md)                 | Fase 0 de homogeneización y horizontes de producto                     |
+| [docs/ESTANDARES.md](./docs/ESTANDARES.md)           | Estándares de código comunes a todos mis proyectos                     |
 | [CONTRIBUTING.md](./CONTRIBUTING.md)                 | Ramas (`master`, `develop`, `feature/*`) y cómo publicar               |
 
 ## Puesta en marcha
@@ -76,5 +78,5 @@ rellena las credenciales de Supabase (ver [DESPLIEGUE](./docs/DESPLIEGUE.md)).
 
 ## Autor
 
-**Adrián Martínez Medina** · [Portfolio](https://adrimartinezmedina.github.io/react-portfolio-cv/) ·
+**Adrián Martínez Medina** · [Portfolio](https://adrianmartinezmedina.dev/) ·
 [GitHub](https://github.com/AdriMartinezMedina) · Licencia [MIT](./LICENSE)
