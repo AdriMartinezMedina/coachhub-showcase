@@ -39,3 +39,24 @@
 | **vue-tsc** (`nuxt typecheck`)             | Comprobación de tipos                                           |
 | **GitHub Actions**                         | CI: lint, typecheck, tests y build en cada push                 |
 | **Vercel**                                 | Hosting estático de la web/PWA                                  |
+
+## Instalación y configuración
+
+**Requisitos**: **Node ≥ 22.5** (Nuxt Content usa `node:sqlite`) y npm. Para los e2e, una vez:
+`npx playwright install chromium`. Para las apps nativas: Android Studio (Android) y Xcode en macOS (iOS).
+
+```bash
+npm install                 # instala y activa husky (hook de rama + lint-staged)
+npm run dev                 # http://localhost:3000
+```
+
+Sin variables funciona en **modo local** (todo en el dispositivo). Para cuentas y sincronización, copia
+`.env.example` a `.env`:
+
+| Variable                        | Para qué                                                    |
+| ------------------------------- | ----------------------------------------------------------- |
+| `NUXT_PUBLIC_SUPABASE_URL`      | URL del proyecto de Supabase                                |
+| `NUXT_PUBLIC_SUPABASE_ANON_KEY` | Clave pública (anon); la seguridad la dan las políticas RLS |
+| `SITE_URL` (al generar)         | URL pública para el sitemap                                 |
+
+Las migraciones de `supabase/migrations` se aplican con la CLI de Supabase. Detalle en [DESPLIEGUE.md](./DESPLIEGUE.md).
