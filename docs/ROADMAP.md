@@ -2,6 +2,29 @@
 
 > Documento vivo. Parte del estado real del repositorio (Fases 0–8 de la especificación inicial, [FUNCIONALIDADES.md](./FUNCIONALIDADES.md), `FASE8.md` y [PUBLICACION.md](./PUBLICACION.md)) y de un análisis de apps similares. Última revisión: 2026-11-28.
 
+> **Estado a 2026-12-16** · Versión publicada **0.9.5** · Producción <https://coachhub.adrianmartinezmedina.dev>.
+> De H0 ya está: H0-1 (Git Flow con `develop`/`master`, husky y lint-staged) y la parte de CI de lint, typecheck,
+> unitarios y build. Falta: e2e y Lighthouse en CI (H0-3), entornos (H0-4, **sin previews**: Vercel solo despliega
+> `master` para no gastar), RLS probada (H0-5), Sentry (H0-6) y CHANGELOG (H0-7).
+
+---
+
+## 0. Fase 0 – Homogeneización con el resto de proyectos (prioritaria)
+
+Alinear el código con los [estándares comunes](./ESTANDARES.md). Auditoría del 2026-12-15: ~10.500 líneas, **2 % de
+líneas comentadas** (el más bajo de todos los proyectos), servicios con interfaces pero implementados como funciones
+fábrica, 57 tests unitarios y 21 e2e que **no se ejecutan en CI**.
+
+| Id   | Tarea                                                                                                                                                                                                                                            | Esfuerzo | Estado |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------ |
+| F0.1 | **Servicios a clases**: `LocalAuthService`, `SupabaseAuthService`, `SyncedUserDataRepository`, `SyncQueue`… que implementan las interfaces de `app/services/types.ts`, con el cliente de Supabase y el almacenamiento inyectados por constructor | M        | ⬜     |
+| F0.2 | **Comentarios**: cabecera de propósito y JSDoc en `app/services`, `app/composables` y `app/utils`; el porqué de la cola offline y de la fusión invitado → cuenta                                                                                 | M        | ⬜     |
+| F0.3 | **Más unitarios**: cada implementación de servicio (local, supabase con cliente simulado, synced) y la cola con reintentos                                                                                                                       | M        | ⬜     |
+| F0.4 | **e2e en CI** (incluye H0-3): Playwright en GitHub Actions sobre `generate:web`, móvil y escritorio                                                                                                                                              | S        | ⬜     |
+| F0.5 | Documentación para IA y escaparate: `AGENTS.md`, `docs/ESTANDARES.md` común, `scripts/sync-showcase.mjs`                                                                                                                                         | S        | ✅     |
+
+Después, el orden de la sección 6 sigue vigente, con H0-3 ya cubierto por F0.4.
+
 ---
 
 ## 1. Punto de partida
